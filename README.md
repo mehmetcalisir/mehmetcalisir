@@ -18,4 +18,4 @@ Also in the works: a WordPress block theme with 13 style variations, a block lib
 
 **Stack:** PHP · JavaScript · Python · MySQL · PostgreSQL · Redis · Docker · Linux · Cloudflare · n8n
 
-[mehmetcalisir.com](https://mehmetcalisir.com) · [doruva.com](https://doruva.com) · [LinkedIn](https://www.linkedin.com/in/mehmet-%C3%A7ali%C5%9Fir-807009340/) · [X](https://x.com/MehmetCalisirrr)
+[mehmetcalisir.com](https://mehmetcalisir.com) · [doruva.com](https://doruva.com) · [LinkedIn](https://www.linkedin.com/in/mehmetcalisir/) · [X](https://x.com/MehmetCalisirrr)
