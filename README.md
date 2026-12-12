@@ -11,8 +11,9 @@ I design, build and rank websites. For more than ten years I have worked on web 
 | [Doruva SEO Inspector](https://github.com/doruva/doruva-seo-inspector) | Chrome and Firefox extension: inspect any page's SEO in one click |
 | [Doruva Migrate](https://github.com/doruva/doruva-migrate) | Back up and move a WordPress site in a single file |
 | [Doruva Linkchecker](https://github.com/doruva/doruva-linkchecker) | Internal link map and broken link checker for WordPress |
-
-Also in the works: a WordPress block theme with 13 style variations, a block library and one-click starter sites.
+| [Doruva Thema](https://github.com/doruva/doruva-thema) | WordPress block theme with thirteen style variations and Turkish-ready fonts |
+| [Doruva Blocks](https://github.com/doruva/doruva-blocks) | Design blocks for agency sites, edited from the block sidebar |
+| [Doruva Starter Sites](https://github.com/doruva/doruva-starter-sites) | Thirteen complete demo sites for Doruva Thema, imported in one click |
 
 **Work:** web design · technical SEO · GEO/AEO (AI visibility) · WordPress · e-commerce (WooCommerce, ikas, Ticimax) · custom software
 
