@@ -10,6 +10,7 @@ I design, build and rank websites. For more than ten years I have worked on web 
 | [Doruva SEO MCP](https://github.com/doruva/doruva-seo-mcp) | MCP server that gives AI assistants SEO tools: audits, crawls, schema, AI visibility, PageSpeed, Search Console |
 | [Doruva SEO Inspector](https://github.com/doruva/doruva-seo-inspector) | Chrome and Firefox extension: inspect any page's SEO and AI visibility in one click |
 | [Doruva Migrate](https://github.com/doruva/doruva-migrate) | Back up and move a WordPress site in a single file |
+| [Doruva Consent](https://github.com/doruva/doruva-consent) | Free KVKK and GDPR cookie consent with Google Consent Mode v2, for any website and WordPress |
 | [Doruva Linkchecker](https://github.com/doruva/doruva-linkchecker) | Internal link map and broken link checker for WordPress |
 | [Doruva Thema](https://github.com/doruva/doruva-thema) | WordPress block theme with thirteen style variations and Turkish-ready fonts |
 | [Doruva Blocks](https://github.com/doruva/doruva-blocks) | Design blocks for agency sites, edited from the block sidebar |
